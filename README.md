@@ -17,118 +17,45 @@
 
 ---
 
-## 👨‍💻 Tentang Saya
+# 💫 Tentang Saya:
+Halo, saya Ferry 👋
 
-```kotlin
-object Ferry {
-    val nama     = "Ferry Maulana"
-    val peran    = listOf("Full-Stack Developer", "Android Developer", "AI Enthusiast")
-    val fokus    = "Aplikasi yang cepat, rapi, dan benar-benar dipakai orang"
-    val bahasa   = listOf("Indonesia", "English")
-    val situs    = "https://aufer.my.id"
-}
-```
+Full-Stack dan Android Developer yang senang membangun aplikasi web, mobile, dan AI, dari frontend yang rapi sampai backend dan database di belakangnya.
 
-- 📱 Membuat aplikasi Android native (Kotlin) dan cross-platform (Flutter).
-- 🌐 Membangun web dan REST API dengan JavaScript, TypeScript, Go, dan PHP.
-- 🎙️ Bereksperimen dengan AI suara: speech-to-text, text-to-speech, dan transkripsi offline.
-- 🤝 Terbuka untuk kolaborasi dan proyek open source.
+## 🌐 Sosial:
+[![Website](https://img.shields.io/badge/Website-aufer.my.id-06B6D4.svg?logo=googlechrome&logoColor=white)](https://aufer.my.id) [![GitHub](https://img.shields.io/badge/GitHub-ICR--1-181717.svg?logo=github&logoColor=white)](https://github.com/ICR-1)
 
----
+# 💻 Tech Stack:
+![Kotlin](https://img.shields.io/badge/kotlin-%237F52FF.svg?style=for-the-badge&logo=kotlin&logoColor=white) ![Dart](https://img.shields.io/badge/dart-%230175C2.svg?style=for-the-badge&logo=dart&logoColor=white) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Go](https://img.shields.io/badge/go-%2300ADD8.svg?style=for-the-badge&logo=go&logoColor=white) ![PHP](https://img.shields.io/badge/php-%23777BB4.svg?style=for-the-badge&logo=php&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Bash](https://img.shields.io/badge/bash-%234EAA25.svg?style=for-the-badge&logo=gnubash&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white) ![Vite](https://img.shields.io/badge/vite-%23646CFF.svg?style=for-the-badge&logo=vite&logoColor=white) ![Flutter](https://img.shields.io/badge/Flutter-%2302569B.svg?style=for-the-badge&logo=Flutter&logoColor=white) ![Jetpack Compose](https://img.shields.io/badge/Jetpack%20Compose-4285F4?style=for-the-badge&logo=jetpackcompose&logoColor=white) ![Android](https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB) ![Laravel](https://img.shields.io/badge/laravel-%23FF2D20.svg?style=for-the-badge&logo=laravel&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white) ![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-a08021?style=for-the-badge&logo=firebase&logoColor=ffcd34) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white) ![Arch Linux](https://img.shields.io/badge/Arch%20Linux-1793D1?logo=arch-linux&logoColor=fff&style=for-the-badge) ![VS Code](https://img.shields.io/badge/VS%20Code-0078d7.svg?style=for-the-badge&logo=visual-studio-code&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) ![Bun](https://img.shields.io/badge/Bun-%23000000.svg?style=for-the-badge&logo=bun&logoColor=white)
 
-## 🧰 Tech Stack
+# 🚀 Proyek Pilihan:
+- 🎙️ [**Trifer Noter**](https://github.com/ICR-1/trifer-noter): perekam dan pencatat rapat atau kuliah berbahasa Indonesia, transkripsi offline di Android (Kotlin)
+- 🎵 [**Spotidown**](https://github.com/ICR-1/spotidown): unduh lagu MP3 dan putar offline dengan lirik tersinkron (Android)
+- 🚀 [**Space Mission Design Game**](https://github.com/ICR-1/SpaceMissionDesignGame): game web untuk merancang misi luar angkasa (TypeScript)
+- 🖼️ [**Portofolio**](https://github.com/ICR-1/fe_porto): situs pribadi di [aufer.my.id](https://aufer.my.id) (JavaScript)
 
-<div align="center">
+# 📊 Statistik GitHub:
 
-### Bahasa
+[![GitHub Stats](https://github-stats-extended.vercel.app/api?username=ICR-1&show_icons=true&include_all_commits=true&theme=tokyonight)](https://github.com/ICR-1)
 
-<img src="https://skillicons.dev/icons?i=kotlin,dart,ts,js,go,php,py,bash,html,css&perline=10" alt="Bahasa pemrograman" />
+[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=ICR-1&layout=compact&theme=tokyonight&langs_count=8)](https://github.com/ICR-1)
 
-### Frontend & Mobile
+<img src="https://github-readme-streak-stats-eight.vercel.app?user=ICR-1&theme=tokyonight&hide_border=true&background=1a1b27" height="200" alt="streak graph" />
 
-<img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,flutter,androidstudio,vite&perline=6" alt="Frontend dan mobile" />
+## 🐍 Grafik Kontribusi
 
-### Backend & Database
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/github-snake.svg" />
+  <img alt="Animasi ular memakan grafik kontribusi" src="./assets/github-snake.svg" />
+</picture>
 
-<img src="https://skillicons.dev/icons?i=nodejs,express,laravel,mysql,postgres,sqlite,firebase&perline=7" alt="Backend dan database" />
+## 🏆 Trofi GitHub
 
-### Tools & DevOps
+![](https://github-trophies.vercel.app/?username=ICR-1&theme=tokyonight&no-frame=true&background=1a1b27)
 
-<img src="https://skillicons.dev/icons?i=git,github,docker,arch,vscode,figma,bun&perline=7" alt="Tools dan DevOps" />
-
-</div>
-
-<details>
-<summary><b>Ringkasan tingkat penggunaan</b></summary>
-
-| Area | Teknologi | Dipakai untuk |
-| --- | --- | --- |
-| Mobile | Kotlin, Jetpack Compose, Flutter | Aplikasi Android native dan lintas platform |
-| Frontend | JavaScript, TypeScript, HTML, CSS, Tailwind | Web app dan landing page |
-| Backend | Node.js, Go, PHP (Laravel) | REST API dan layanan server |
-| Data | MySQL, PostgreSQL, SQLite | Penyimpanan dan query |
-| AI | Python, Whisper, SoVITS | STT dan TTS |
-| Tooling | Git, GitHub Actions, Docker, Linux | Alur kerja dan deployment |
-
-</details>
-
----
-
-## 🚀 Proyek Pilihan
-
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/ICR-1/trifer-noter">🎙️ Trifer Noter</a></h3>
-      Perekam dan pencatat rapat atau kuliah berbahasa Indonesia. Transkripsi berjalan offline di Android.<br/><br/>
-      <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white" alt="Kotlin" />
-      <img src="https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=white" alt="Android" />
-      <img src="https://img.shields.io/badge/Apache--2.0-blue?style=flat-square" alt="Lisensi Apache-2.0" />
-    </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/ICR-1/spotidown">🎵 Spotidown</a></h3>
-      Aplikasi Android untuk mengunduh lagu MP3 dan memutarnya offline dengan lirik tersinkron.<br/><br/>
-      <img src="https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=white" alt="Android" />
-      <img src="https://img.shields.io/badge/Offline%20Player-0f172a?style=flat-square" alt="Offline player" />
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/ICR-1/SpaceMissionDesignGame">🚀 Space Mission Design Game</a></h3>
-      Game web untuk merancang misi luar angkasa.<br/><br/>
-      <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
-    </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/ICR-1/fe_porto">🖼️ Portofolio</a></h3>
-      Situs portofolio pribadi. Lihat versi langsungnya di <a href="https://aufer.my.id">aufer.my.id</a>.<br/><br/>
-      <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" />
-    </td>
-  </tr>
-</table>
-
----
-
-## 📊 Statistik GitHub
-
-<div align="center">
-
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=ICR-1&show_icons=true&theme=tokyonight&hide_border=true" alt="Statistik GitHub" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ICR-1&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Bahasa teratas" />
-
-<img src="https://streak-stats.demolab.com?user=ICR-1&theme=tokyonight&hide_border=true" alt="Streak GitHub" />
-
-</div>
-
-
-### 🐍 Grafik Kontribusi
-
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/github-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/github-snake.svg" />
-    <img alt="Animasi ular memakan grafik kontribusi" src="./assets/github-snake.svg" />
-  </picture>
-</div>
+### ✍️ Kutipan Dev Acak
+![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
 
 ---
 
@@ -142,5 +69,3 @@ object Ferry {
 <sub>Punya ide proyek atau ingin kolaborasi? Buka <a href="https://github.com/ICR-1/ICR-1/issues">issue</a> atau kunjungi situs saya.</sub>
 
 </div>
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:06b6d4,50:1d4ed8,100:0f172a&height=120&section=footer" alt="Footer" />
