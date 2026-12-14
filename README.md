@@ -7,10 +7,6 @@
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3200&pause=900&color=22D3EE&center=true&vCenter=true&width=640&lines=Halo%2C+saya+Ferry+%F0%9F%91%8B;Membangun+web%2C+mobile%2C+dan+AI+dari+nol;Kotlin+%7C+Flutter+%7C+TypeScript+%7C+Go+%7C+Python;Senang+merilis+proyek+open+source" alt="Teks mengetik" />
 </a>
 
-<br/>
-
-<a href="https://github.com/ICR-1?tab=followers"><img src="https://img.shields.io/github/followers/ICR-1?label=Followers&style=flat-square&logo=github&color=0f172a" alt="Followers" /></a>
-
 </div>
 
 ---
@@ -42,9 +38,6 @@ Full-Stack dan Android Developer yang senang membangun aplikasi web, mobile, dan
 ## 🏆 Trofi GitHub
 
 ![](https://github-trophies.vercel.app/?username=ICR-1&theme=tokyonight&no-frame=true&background=1a1b27)
-
-### ✍️ Kutipan Dev Acak
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
 
 ---
 
